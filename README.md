@@ -29,7 +29,7 @@ For this exercise, I converted BMI and charges to integers and used the full dat
 
 ## Run in Google Colab
 
-1. Open the repository’s `.ipynb` notebook in [Google Colab]([https://colab.research.google.com/](https://colab.research.google.com/drive/1wg-0X5f8Ca2XOjjzDm-TgU-IyKPTgSwx?usp=sharing)).
+1. [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1wg-0X5f8Ca2XOjjzDm-TgU-IyKPTgSwx?usp=sharing)
 2. Upload `insurance.csv` to the session using the **Files** panel. The notebook expects these columns in the CSV header.
 
    ```csv
@@ -39,7 +39,3 @@ For this exercise, I converted BMI and charges to integers and used the full dat
 3. Select **Runtime → Run all** to generate the plots and calculate the score.
 
 **Libraries** · pandas, NumPy, Matplotlib, Seaborn, SciPy and scikit-learn
-
-## Learning reference
-
-I followed the [Insurance.ipynb walkthrough on Google Colab](https://colab.research.google.com/drive/1QlZkG9BSj_JHeqcjidEuVj-gTmwxLvBi?usp=sharing) as a guided exercise. See also [Akarsh Vyas’s Machine Learning repository](https://github.com/AkarshVyas/Machine-Learning-Part-1).
