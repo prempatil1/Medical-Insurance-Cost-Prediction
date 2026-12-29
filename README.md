@@ -29,7 +29,7 @@ For this exercise, I converted BMI and charges to integers and used the full dat
 
 ## Run in Google Colab
 
-1. Open the repository’s `.ipynb` notebook in [Google Colab](https://colab.research.google.com/).
+1. Open the repository’s `.ipynb` notebook in [Google Colab]([https://colab.research.google.com/](https://colab.research.google.com/drive/1wg-0X5f8Ca2XOjjzDm-TgU-IyKPTgSwx?usp=sharing)).
 2. Upload `insurance.csv` to the session using the **Files** panel. The notebook expects these columns in the CSV header.
 
    ```csv
